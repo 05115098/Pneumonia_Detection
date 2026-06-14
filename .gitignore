@@ -1,0 +1,16 @@
+data/
+archive/
+*.pth
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+.env/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
